@@ -28,6 +28,11 @@ body {
 }
 
 a { color: var(--leaf-strong); }
+a:focus-visible, .button:focus-visible {
+  outline: 3px solid var(--leaf-strong);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
 
 .shell {
   width: min(920px, calc(100% - 32px));
